@@ -1,0 +1,950 @@
+{
+  "favorites": [
+    {
+      "id": "654373",
+      "image": "https://img.spoonacular.com/recipes/654373-312x231.jpg",
+      "imageType": "jpg",
+      "title": "Palak Paneer",
+      "readyInMinutes": 45,
+      "servings": 16,
+      "sourceUrl": "https://www.foodista.com/recipe/CTWYZBJF/palak-paneer",
+      "vegetarian": false,
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": false,
+      "veryHealthy": false,
+      "cheap": false,
+      "veryPopular": false,
+      "sustainable": false,
+      "lowFodmap": false,
+      "weightWatcherSmartPoints": 10,
+      "gaps": "no",
+      "preparationMinutes": null,
+      "cookingMinutes": null,
+      "aggregateLikes": 1,
+      "healthScore": 20,
+      "creditsText": "Foodista.com – The Cooking Encyclopedia Everyone Can Edit",
+      "license": "CC BY 3.0",
+      "sourceName": "Foodista",
+      "pricePerServing": 140.49,
+      "summary": "Palak Paneer is a <b>gluten free and ketogenic</b> main course. For <b>$1.4 per serving</b>, this recipe <b>covers 24%</b> of your daily requirements of vitamins and minerals. This recipe serves 16. One serving contains <b>301 calories</b>, <b>17g of protein</b>, and <b>24g of fat</b>. Not a lot of people really liked this Indian dish. 1 person were impressed by this recipe. This recipe from Foodista requires tomato, cheese, spinach, and garam masala. From preparation to the plate, this recipe takes approximately <b>45 minutes</b>. Taking all factors into account, this recipe <b>earns a spoonacular score of 65%</b>, which is solid. Similar recipes are <a href=\"https://spoonacular.com/recipes/palak-paneer-restaurant-style-punjabi-palak-paneer-600320\">Palak Paneer | Restaurant style Punjabi Palak Paneer</a>, <a href=\"https://spoonacular.com/recipes/dinner-tonight-palak-aalu-palak-paneers-cousin-1297965\">Dinner Tonight: Palak Aalu, Palak Paneer's Cousin</a>, and <a href=\"https://spoonacular.com/recipes/dinner-tonight-palak-aalu-palak-paneers-cousin-208659\">Dinner Tonight: Palak Aalu, Palak Paneer's Cousin</a>.",
+      "cuisines": [
+        "Indian",
+        "Asian"
+      ],
+      "dishTypes": [
+        "lunch",
+        "main course",
+        "main dish",
+        "dinner"
+      ],
+      "diets": [
+        "gluten free",
+        "ketogenic"
+      ],
+      "occasions": [],
+      "spoonacularScore": 67.38011932373047,
+      "spoonacularSourceUrl": "https://spoonacular.com/palak-paneer-654373"
+    },
+    {
+      "id": "654959",
+      "image": "https://img.spoonacular.com/recipes/654959-556x370.jpg",
+      "imageType": "jpg",
+      "title": "Pasta With Tuna",
+      "readyInMinutes": 45,
+      "servings": 4,
+      "sourceUrl": "https://www.foodista.com/recipe/K6QWSKQM/pasta-with-tuna",
+      "vegetarian": false,
+      "vegan": false,
+      "glutenFree": false,
+      "dairyFree": false,
+      "veryHealthy": true,
+      "cheap": false,
+      "veryPopular": false,
+      "sustainable": false,
+      "lowFodmap": false,
+      "weightWatcherSmartPoints": 11,
+      "gaps": "no",
+      "preparationMinutes": null,
+      "cookingMinutes": null,
+      "aggregateLikes": 2,
+      "healthScore": 90,
+      "creditsText": "foodista.com",
+      "license": null,
+      "sourceName": "foodista.com",
+      "pricePerServing": 168.12,
+      "extendedIngredients": [
+        {
+          "id": 20081,
+          "aisle": "Baking",
+          "image": "flour.png",
+          "consistency": "SOLID",
+          "name": "flour",
+          "nameClean": "flour",
+          "original": "2 tablespoons Flour",
+          "originalName": "Flour",
+          "amount": 2,
+          "unit": "tablespoons",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 2,
+              "unitShort": "Tbsps",
+              "unitLong": "Tbsps"
+            },
+            "metric": {
+              "amount": 2,
+              "unitShort": "Tbsps",
+              "unitLong": "Tbsps"
+            }
+          }
+        },
+        {
+          "id": 11291,
+          "aisle": "Produce",
+          "image": "spring-onions.jpg",
+          "consistency": "SOLID",
+          "name": "green onions",
+          "nameClean": "green onions",
+          "original": "cup Green Onions, chopped",
+          "originalName": "Green Onions, chopped",
+          "amount": 1,
+          "unit": "cup",
+          "meta": [
+            "chopped"
+          ],
+          "measures": {
+            "us": {
+              "amount": 1,
+              "unitShort": "cup",
+              "unitLong": "cup"
+            },
+            "metric": {
+              "amount": 100,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 1085,
+          "aisle": "Milk, Eggs, Other Dairy",
+          "image": "img.spoonacular.",
+          "consistency": "LIQUID",
+          "name": "non-fat milk",
+          "nameClean": "non-fat milk",
+          "original": "1 1/4 cups Non-Fat Milk",
+          "originalName": "Non-Fat Milk",
+          "amount": 1.25,
+          "unit": "cups",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 1.25,
+              "unitShort": "cups",
+              "unitLong": "cups"
+            },
+            "metric": {
+              "amount": 306.25,
+              "unitShort": "ml",
+              "unitLong": "milliliters"
+            }
+          }
+        },
+        {
+          "id": 4053,
+          "aisle": "Oil, Vinegar, Salad Dressing",
+          "image": "olive-oil.jpg",
+          "consistency": "LIQUID",
+          "name": "olive oil",
+          "nameClean": "olive oil",
+          "original": "2 tablespoons Olive Oil",
+          "originalName": "Olive Oil",
+          "amount": 2,
+          "unit": "tablespoons",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 2,
+              "unitShort": "Tbsps",
+              "unitLong": "Tbsps"
+            },
+            "metric": {
+              "amount": 2,
+              "unitShort": "Tbsps",
+              "unitLong": "Tbsps"
+            }
+          }
+        },
+        {
+          "id": 11282,
+          "aisle": "Produce",
+          "image": "brown-onion.png",
+          "consistency": "SOLID",
+          "name": "onion",
+          "nameClean": "onion",
+          "original": "2 tablespoons Onion, minced",
+          "originalName": "Onion, minced",
+          "amount": 2,
+          "unit": "tablespoons",
+          "meta": [
+            "minced"
+          ],
+          "measures": {
+            "us": {
+              "amount": 2,
+              "unitShort": "Tbsps",
+              "unitLong": "Tbsps"
+            },
+            "metric": {
+              "amount": 2,
+              "unitShort": "Tbsps",
+              "unitLong": "Tbsps"
+            }
+          }
+        },
+        {
+          "id": 1033,
+          "aisle": "Cheese",
+          "image": "parmesan.jpg",
+          "consistency": "SOLID",
+          "name": "parmesan cheese",
+          "nameClean": "parmesan cheese",
+          "original": "1/4 cup Parmesan Cheese, grated",
+          "originalName": "Parmesan Cheese, grated",
+          "amount": 0.25,
+          "unit": "cup",
+          "meta": [
+            "grated"
+          ],
+          "measures": {
+            "us": {
+              "amount": 0.25,
+              "unitShort": "cups",
+              "unitLong": "cups"
+            },
+            "metric": {
+              "amount": 25,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 10511297,
+          "aisle": "Produce",
+          "image": "parsley.jpg",
+          "consistency": "SOLID",
+          "name": "parsley",
+          "nameClean": "parsley",
+          "original": "cup Fresh Parsley or Basil, chopped",
+          "originalName": "Fresh Parsley or Basil, chopped",
+          "amount": 1,
+          "unit": "cup",
+          "meta": [
+            "fresh",
+            "chopped"
+          ],
+          "measures": {
+            "us": {
+              "amount": 1,
+              "unitShort": "cup",
+              "unitLong": "cup"
+            },
+            "metric": {
+              "amount": 60,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 20420,
+          "aisle": "Pasta and Rice",
+          "image": "fusilli.jpg",
+          "consistency": "SOLID",
+          "name": "tubular pasta",
+          "nameClean": "tubular pasta",
+          "original": "8 ounces Tubular Pasta",
+          "originalName": "Tubular Pasta",
+          "amount": 8,
+          "unit": "ounces",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 8,
+              "unitShort": "oz",
+              "unitLong": "ounces"
+            },
+            "metric": {
+              "amount": 226.796,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 11304,
+          "aisle": "Produce",
+          "image": "peas.jpg",
+          "consistency": "SOLID",
+          "name": "peas",
+          "nameClean": "peas",
+          "original": "1 cup Frozen Peas, thawed",
+          "originalName": "Frozen Peas, thawed",
+          "amount": 1,
+          "unit": "cup",
+          "meta": [
+            "frozen",
+            "thawed"
+          ],
+          "measures": {
+            "us": {
+              "amount": 1,
+              "unitShort": "cup",
+              "unitLong": "cup"
+            },
+            "metric": {
+              "amount": 145,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 6168,
+          "aisle": "Condiments",
+          "image": "hot-sauce-or-tabasco.png",
+          "consistency": "LIQUID",
+          "name": "dsh pepper sauce",
+          "nameClean": "dsh pepper sauce",
+          "original": "1 dsh Hot Pepper Sauce",
+          "originalName": "dsh Hot Pepper Sauce",
+          "amount": 1,
+          "unit": "",
+          "meta": [
+            "hot"
+          ],
+          "measures": {
+            "us": {
+              "amount": 1,
+              "unitShort": "",
+              "unitLong": ""
+            },
+            "metric": {
+              "amount": 1,
+              "unitShort": "",
+              "unitLong": ""
+            }
+          }
+        },
+        {
+          "id": 15121,
+          "aisle": "Canned and Jarred",
+          "image": "canned-tuna.png",
+          "consistency": "SOLID",
+          "name": "water-packed tuna",
+          "nameClean": "water-packed tuna",
+          "original": "6 1/2 ounces Can Water-Packed Tuna, drained",
+          "originalName": "Water-Packed Tuna, drained",
+          "amount": 6.5,
+          "unit": "ounces",
+          "meta": [
+            "drained"
+          ],
+          "measures": {
+            "us": {
+              "amount": 6.5,
+              "unitShort": "oz",
+              "unitLong": "ounces"
+            },
+            "metric": {
+              "amount": 184.272,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        }
+      ],
+      "summary": "Pasta With Tunan is a <b>pescatarian</b> main course. This recipe serves 4. For <b>$1.68 per serving</b>, this recipe <b>covers 28%</b> of your daily requirements of vitamins and minerals. One serving contains <b>423 calories</b>, <b>24g of protein</b>, and <b>10g of fat</b>. 2 people have made this recipe and would make it again. This recipe from Foodista requires flour, parsley, non-fat milk, and parmesan cheese. From preparation to the plate, this recipe takes around <b>45 minutes</b>. All things considered, we decided this recipe <b>deserves a spoonacular score of 92%</b>. This score is amazing. <a href=\"https://spoonacular.com/recipes/pasta-and-tuna-salad-ensalada-de-pasta-y-atn-226303\">Pastan and Tuna Salad (Ensalada de Pasta y Atún)</a>, <a href=\"https://spoonacular.com/recipes/tuna-pasta-565100\">Tuna Pasta</a>, and <a href=\"https://spoonacular.com/recipes/tuna-pasta-89136\">Tuna Pasta</a> are very similar to this recipe.",
+      "cuisines": [],
+      "dishTypes": [
+        "side dish",
+        "lunch",
+        "main course",
+        "main dish",
+        "dinner"
+      ],
+      "diets": [
+        "pescatarian"
+      ],
+      "occasions": [],
+      "instructions": "<ol><li>Cook pasta in a large pot of boiling water until al dente. Drain and return to warm pot. Put olive oil in saucepan and add onion. Saute until transparent. Stir in flour and cook for a few seconds and then whisk in milk. Stir constantly until this thickens. Add peas, tuna (shredded into chunks,) parsley, green onions, cheese and hot pepper sauce. Pour over pasta and stir gently to mix. Serve at once.</li></ol>",
+      "analyzedInstructions": [
+        {
+          "name": "",
+          "steps": [
+            {
+              "number": 1,
+              "step": "Cook pasta in a large pot of boiling water until al dente.",
+              "ingredients": [
+                {
+                  "id": 20420,
+                  "name": "pasta",
+                  "localizedName": "pasta",
+                  "image": "https://spoonacular.com/cdn/ingredients_100x100/fusilli.jpg"
+                },
+                {
+                  "id": 14412,
+                  "name": "water",
+                  "localizedName": "water",
+                  "image": "water.png"
+                }
+              ],
+              "equipment": [
+                {
+                  "id": 404752,
+                  "name": "pot",
+                  "localizedName": "pot",
+                  "image": "https://spoonacular.com/cdn/equipment_100x100/stock-pot.jpg"
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "step": "Drain and return to warm pot. Put olive oil in saucepan and add onion.",
+              "ingredients": [
+                {
+                  "id": 4053,
+                  "name": "olive oil",
+                  "localizedName": "olive oil",
+                  "image": "olive-oil.jpg"
+                },
+                {
+                  "id": 11282,
+                  "name": "onion",
+                  "localizedName": "onion",
+                  "image": "brown-onion.png"
+                }
+              ],
+              "equipment": [
+                {
+                  "id": 404669,
+                  "name": "sauce pan",
+                  "localizedName": "sauce pan",
+                  "image": "https://spoonacular.com/cdn/equipment_100x100/sauce-pan.jpg"
+                },
+                {
+                  "id": 404752,
+                  "name": "pot",
+                  "localizedName": "pot",
+                  "image": "https://spoonacular.com/cdn/equipment_100x100/stock-pot.jpg"
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "step": "Saute until transparent. Stir in flour and cook for a few seconds and then whisk in milk. Stir constantly until this thickens.",
+              "ingredients": [
+                {
+                  "id": 20081,
+                  "name": "all purpose flour",
+                  "localizedName": "all purpose flour",
+                  "image": "flour.png"
+                },
+                {
+                  "id": 1077,
+                  "name": "milk",
+                  "localizedName": "milk",
+                  "image": "milk.png"
+                }
+              ],
+              "equipment": [
+                {
+                  "id": 404661,
+                  "name": "whisk",
+                  "localizedName": "whisk",
+                  "image": "https://spoonacular.com/cdn/equipment_100x100/whisk.png"
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "step": "Add peas, tuna (shredded into chunks,) parsley, green onions, cheese and hot pepper sauce.",
+              "ingredients": [
+                {
+                  "id": 6168,
+                  "name": "hot sauce",
+                  "localizedName": "hot sauce",
+                  "image": "hot-sauce-or-tabasco.png"
+                },
+                {
+                  "id": 11291,
+                  "name": "green onions",
+                  "localizedName": "green onions",
+                  "image": "spring-onions.jpg"
+                },
+                {
+                  "id": 11297,
+                  "name": "parsley",
+                  "localizedName": "parsley",
+                  "image": "parsley.jpg"
+                },
+                {
+                  "id": 1041009,
+                  "name": "cheese",
+                  "localizedName": "cheese",
+                  "image": "cheddar-cheese.png"
+                },
+                {
+                  "id": 11304,
+                  "name": "peas",
+                  "localizedName": "peas",
+                  "image": "peas.jpg"
+                },
+                {
+                  "id": 10015121,
+                  "name": "tuna",
+                  "localizedName": "tuna",
+                  "image": "https://spoonacular.com/cdn/ingredients_100x100/canned-tuna.png"
+                }
+              ],
+              "equipment": []
+            },
+            {
+              "number": 5,
+              "step": "Pour over pasta and stir gently to mix.",
+              "ingredients": [
+                {
+                  "id": 20420,
+                  "name": "pasta",
+                  "localizedName": "pasta",
+                  "image": "https://spoonacular.com/cdn/ingredients_100x100/fusilli.jpg"
+                }
+              ],
+              "equipment": []
+            },
+            {
+              "number": 6,
+              "step": "Serve at once.",
+              "ingredients": [],
+              "equipment": []
+            }
+          ]
+        }
+      ],
+      "spoonacularScore": 94.18624114990234,
+      "spoonacularSourceUrl": "https://spoonacular.com/pasta-with-tuna-654959"
+    },
+    {
+      "id": "1095688",
+      "image": "https://img.spoonacular.com/recipes/1095688-556x370.jpg",
+      "imageType": "jpg",
+      "title": "Indian Sweet Jackfruit Dessert",
+      "readyInMinutes": 45,
+      "servings": 10,
+      "sourceUrl": "https://www.foodista.com/recipe/KQNV4HKP/indian-sweet-jackfruit-dessert-recipe-paleo-aip",
+      "vegetarian": true,
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": true,
+      "veryHealthy": false,
+      "cheap": false,
+      "veryPopular": false,
+      "sustainable": false,
+      "lowFodmap": false,
+      "weightWatcherSmartPoints": 4,
+      "gaps": "no",
+      "preparationMinutes": null,
+      "cookingMinutes": null,
+      "aggregateLikes": 1,
+      "healthScore": 0,
+      "creditsText": "Foodista.com – The Cooking Encyclopedia Everyone Can Edit",
+      "license": "CC BY 3.0",
+      "sourceName": "Foodista",
+      "pricePerServing": 28.57,
+      "extendedIngredients": [
+        {
+          "id": 9144,
+          "aisle": "Produce",
+          "image": "jackfruit.jpg",
+          "consistency": "SOLID",
+          "name": "jackfruit segents",
+          "nameClean": "jackfruit segents",
+          "original": "1/2 lb (250 g) sweet jackfruit segments",
+          "originalName": "1/2 lb sweet jackfruit segents",
+          "amount": 250,
+          "unit": "g",
+          "meta": [
+            "sweet"
+          ],
+          "measures": {
+            "us": {
+              "amount": 8.818,
+              "unitShort": "oz",
+              "unitLong": "ounces"
+            },
+            "metric": {
+              "amount": 250,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 19296,
+          "aisle": "Nut butters, Jams, and Honey",
+          "image": "honey.png",
+          "consistency": "LIQUID",
+          "name": "honey",
+          "nameClean": "honey",
+          "original": "2 Tablespoons (30 ml) honey",
+          "originalName": "Tablespoons honey",
+          "amount": 30,
+          "unit": "ml",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 1.454,
+              "unitShort": "fl. oz",
+              "unitLong": "fl. ozs"
+            },
+            "metric": {
+              "amount": 30,
+              "unitShort": "ml",
+              "unitLong": "milliliters"
+            }
+          }
+        },
+        {
+          "id": 93747,
+          "aisle": "Gluten Free",
+          "image": "coconut-flour-or-other-gluten-free-flour.jpg",
+          "consistency": "SOLID",
+          "name": "coconut flour",
+          "nameClean": "coconut flour",
+          "original": "1/3 cup (36 g) coconut flour",
+          "originalName": "1/3 cup coconut flour",
+          "amount": 36,
+          "unit": "g",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 1.27,
+              "unitShort": "oz",
+              "unitLong": "ounces"
+            },
+            "metric": {
+              "amount": 36,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 2047,
+          "aisle": "Spices and Seasonings",
+          "image": "salt.jpg",
+          "consistency": "SOLID",
+          "name": "salt",
+          "nameClean": "salt",
+          "original": "1/4 teaspoon (1 g) salt",
+          "originalName": "1/4 teaspoon salt",
+          "amount": 1,
+          "unit": "g",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 0.035,
+              "unitShort": "oz",
+              "unitLong": "ounces"
+            },
+            "metric": {
+              "amount": 1,
+              "unitShort": "g",
+              "unitLong": "gram"
+            }
+          }
+        },
+        {
+          "id": 4047,
+          "aisle": "Baking",
+          "image": "oil-coconut.jpg",
+          "consistency": "LIQUID",
+          "name": "coconut oil",
+          "nameClean": "coconut oil",
+          "original": "1/2 Tablespoon (7 g) coconut oil or ghee",
+          "originalName": "1/2 Tablespoon coconut oil or ghee",
+          "amount": 7,
+          "unit": "g",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 0.247,
+              "unitShort": "oz",
+              "unitLong": "ounces"
+            },
+            "metric": {
+              "amount": 7,
+              "unitShort": "g",
+              "unitLong": "grams"
+            }
+          }
+        },
+        {
+          "id": 4047,
+          "aisle": "Baking",
+          "image": "oil-coconut.jpg",
+          "consistency": "LIQUID",
+          "name": "coconut oil to cook in",
+          "nameClean": "coconut oil to cook in",
+          "original": "4 Tablespoons (60 ml) coconut oil to cook in",
+          "originalName": "Tablespoons coconut oil to cook in",
+          "amount": 60,
+          "unit": "ml",
+          "meta": [],
+          "measures": {
+            "us": {
+              "amount": 1.87,
+              "unitShort": "fl. oz",
+              "unitLong": "fl. ozs"
+            },
+            "metric": {
+              "amount": 60,
+              "unitShort": "ml",
+              "unitLong": "milliliters"
+            }
+          }
+        }
+      ],
+      "summary": "The recipe Indian Sweet Jackfruit Dessert is ready <b>in roughly 45 minutes</b> and is definitely an amazing <b>gluten free, dairy free, paleolithic, and lacto ovo vegetarian</b> option for lovers of Indian food. For <b>29 cents per serving</b>, this recipe <b>covers 1%</b> of your daily requirements of vitamins and minerals. This recipe makes 10 servings with <b>104 calories</b>, <b>1g of protein</b>, and <b>7g of fat</b> each. It works well as a dessert. 1 person were glad they tried this recipe. Head to the store and pick up jackfruit segents, honey, coconut flour, and a few other things to make it today. It is brought to you by Foodista. Overall, this recipe earns a <b>rather bad spoonacular score of 10%</b>. <a href=\"https://spoonacular.com/recipes/sweet-potato-bbq-jackfruit-sliders-935646\">Sweet Potato BBQ Jackfruit Sliders</a>, <a href=\"https://spoonacular.com/recipes/sweet-and-spicy-indian-chicken-625636\">Sweet and Spicy Indian Chicken</a>, and <a href=\"https://spoonacular.com/recipes/indian-spiced-sweet-potatoes-476948\">Indian-Spiced Sweet Potatoes</a> are very similar to this recipe.",
+      "cuisines": [
+        "Indian",
+        "Asian"
+      ],
+      "dishTypes": [
+        "dessert"
+      ],
+      "diets": [
+        "gluten free",
+        "dairy free",
+        "paleolithic",
+        "lacto ovo vegetarian",
+        "primal"
+      ],
+      "occasions": [],
+      "instructions": "Place the sweet jackfruit segments, honey, salt, and 1/2 tablespoon of coconut oil into a blender and blend well.\nPlace the puree into a bowl and mix in the coconut flour. Form small balls from the dough  makes around 9-12 balls.\nPlace the 4 tablespoons of coconut oil into a frying pan and pan-fry the balls in the pan. Use a spoon to move the balls around so that theyre fried evenly on all sides.\nCook until the balls are browned\nServe with extra honey or ghee drizzled on top.",
+      "analyzedInstructions": [
+        {
+          "name": "",
+          "steps": [
+            {
+              "number": 1,
+              "step": "Place the sweet jackfruit segments, honey, salt, and 1/2 tablespoon of coconut oil into a blender and blend well.",
+              "ingredients": [
+                {
+                  "id": 4047,
+                  "name": "coconut oil",
+                  "localizedName": "coconut oil",
+                  "image": "oil-coconut.jpg"
+                },
+                {
+                  "id": 9144,
+                  "name": "jackfruit",
+                  "localizedName": "jackfruit",
+                  "image": "jackfruit.jpg"
+                },
+                {
+                  "id": 19296,
+                  "name": "honey",
+                  "localizedName": "honey",
+                  "image": "honey.png"
+                },
+                {
+                  "id": 2047,
+                  "name": "salt",
+                  "localizedName": "salt",
+                  "image": "salt.jpg"
+                }
+              ],
+              "equipment": [
+                {
+                  "id": 404726,
+                  "name": "blender",
+                  "localizedName": "blender",
+                  "image": "https://spoonacular.com/cdn/equipment_100x100/blender.png"
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "step": "Place the puree into a bowl and mix in the coconut flour. Form small balls from the dough  makes around 9-12 balls.",
+              "ingredients": [
+                {
+                  "id": 93747,
+                  "name": "coconut flour",
+                  "localizedName": "coconut flour",
+                  "image": "coconut-flour-or-other-gluten-free-flour.jpg"
+                },
+                {
+                  "id": 0,
+                  "name": "dough",
+                  "localizedName": "dough",
+                  "image": "pizza-dough"
+                }
+              ],
+              "equipment": [
+                {
+                  "id": 404783,
+                  "name": "bowl",
+                  "localizedName": "bowl",
+                  "image": "https://spoonacular.com/cdn/equipment_100x100/bowl.jpg"
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "step": "Place the 4 tablespoons of coconut oil into a frying pan and pan-fry the balls in the pan. Use a spoon to move the balls around so that theyre fried evenly on all sides.",
+              "ingredients": [
+                {
+                  "id": 4047,
+                  "name": "coconut oil",
+                  "localizedName": "coconut oil",
+                  "image": "oil-coconut.jpg"
+                }
+              ],
+              "equipment": [
+                {
+                  "id": 404645,
+                  "name": "frying pan",
+                  "localizedName": "frying pan",
+                  "image": "https://spoonacular.com/cdn/equipment_100x100/pan.png"
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "step": "Cook until the balls are browned",
+              "ingredients": [],
+              "equipment": []
+            },
+            {
+              "number": 5,
+              "step": "Serve with extra honey or ghee drizzled on top.",
+              "ingredients": [
+                {
+                  "id": 19296,
+                  "name": "honey",
+                  "localizedName": "honey",
+                  "image": "honey.png"
+                },
+                {
+                  "id": 93632,
+                  "name": "ghee",
+                  "localizedName": "ghee",
+                  "image": "ghee.jpg"
+                }
+              ],
+              "equipment": []
+            }
+          ]
+        }
+      ],
+      "spoonacularScore": 6.907060146331787,
+      "spoonacularSourceUrl": "https://spoonacular.com/indian-sweet-jackfruit-dessert-1095688"
+    },
+    {
+      "id": "716364",
+      "image": "https://img.spoonacular.com/recipes/716364-312x231.jpg",
+      "imageType": "jpg",
+      "title": "Rice and Peas with Coconut Curry Mackerel",
+      "readyInMinutes": 45,
+      "servings": 4,
+      "sourceUrl": "https://www.afrolems.com/2014/10/31/rice-and-peas-with-coconut-curry-mackerel/",
+      "vegetarian": false,
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": true,
+      "veryHealthy": false,
+      "cheap": false,
+      "veryPopular": false,
+      "sustainable": false,
+      "lowFodmap": false,
+      "weightWatcherSmartPoints": 22,
+      "gaps": "no",
+      "preparationMinutes": null,
+      "cookingMinutes": null,
+      "aggregateLikes": 26,
+      "healthScore": 52,
+      "creditsText": "afrolems.com",
+      "license": null,
+      "sourceName": "afrolems.com",
+      "pricePerServing": 243.53,
+      "summary": "Rice and Peas with Coconut Curry Mackerel could be just the <b>gluten free and dairy free</b> recipe you've been looking for. For <b>$2.44 per serving</b>, you get a main course that serves 4. One serving contains <b>625 calories</b>, <b>31g of protein</b>, and <b>34g of fat</b>. This recipe from Afrolems has 26 fans. From preparation to the plate, this recipe takes around <b>45 minutes</b>. If you have coconut milk, corn starch, garlic, and a few other ingredients on hand, you can make it. A couple people really liked this Indian dish. All things considered, we decided this recipe <b>deserves a spoonacular score of 94%</b>. This score is super. Similar recipes are <a href=\"https://spoonacular.com/recipes/rice-and-peas-with-coconut-curry-mackerel-1585999\">Rice and Peas with Coconut Curry Mackerel</a>, <a href=\"https://spoonacular.com/recipes/coconut-chicken-curry-with-snow-peas-and-rice-1213727\">Coconut Chicken Curry with Snow Peas and Rice</a>, and <a href=\"https://spoonacular.com/recipes/black-eyed-peas-curry-with-coconut-lobia-curry-600742\">Black Eyed Peas Curry (With Coconut) (Lobia Curry)</a>.",
+      "cuisines": [
+        "Indian",
+        "Asian"
+      ],
+      "dishTypes": [
+        "lunch",
+        "main course",
+        "main dish",
+        "dinner"
+      ],
+      "diets": [
+        "gluten free",
+        "dairy free"
+      ],
+      "occasions": [],
+      "spoonacularScore": 94.86676788330078,
+      "spoonacularSourceUrl": "https://spoonacular.com/rice-and-peas-with-coconut-curry-mackerel-716364"
+    },
+    {
+      "id": 1095688,
+      "image": "https://img.spoonacular.com/recipes/1095688-312x231.jpg",
+      "imageType": "jpg",
+      "title": "Indian Sweet Jackfruit Dessert",
+      "readyInMinutes": 45,
+      "servings": 10,
+      "sourceUrl": "https://www.foodista.com/recipe/KQNV4HKP/indian-sweet-jackfruit-dessert-recipe-paleo-aip",
+      "vegetarian": true,
+      "vegan": false,
+      "glutenFree": true,
+      "dairyFree": true,
+      "veryHealthy": false,
+      "cheap": false,
+      "veryPopular": false,
+      "sustainable": false,
+      "lowFodmap": false,
+      "weightWatcherSmartPoints": 4,
+      "gaps": "no",
+      "preparationMinutes": null,
+      "cookingMinutes": null,
+      "aggregateLikes": 1,
+      "healthScore": 0,
+      "creditsText": "Foodista.com – The Cooking Encyclopedia Everyone Can Edit",
+      "license": "CC BY 3.0",
+      "sourceName": "Foodista",
+      "pricePerServing": 28.57,
+      "summary": "The recipe Indian Sweet Jackfruit Dessert is ready <b>in roughly 45 minutes</b> and is definitely an amazing <b>gluten free, dairy free, paleolithic, and lacto ovo vegetarian</b> option for lovers of Indian food. For <b>29 cents per serving</b>, this recipe <b>covers 1%</b> of your daily requirements of vitamins and minerals. This recipe makes 10 servings with <b>104 calories</b>, <b>1g of protein</b>, and <b>7g of fat</b> each. It works well as a dessert. 1 person were glad they tried this recipe. Head to the store and pick up jackfruit segents, honey, coconut flour, and a few other things to make it today. It is brought to you by Foodista. Overall, this recipe earns a <b>rather bad spoonacular score of 10%</b>. <a href=\"https://spoonacular.com/recipes/sweet-potato-bbq-jackfruit-sliders-935646\">Sweet Potato BBQ Jackfruit Sliders</a>, <a href=\"https://spoonacular.com/recipes/sweet-and-spicy-indian-chicken-625636\">Sweet and Spicy Indian Chicken</a>, and <a href=\"https://spoonacular.com/recipes/indian-spiced-sweet-potatoes-476948\">Indian-Spiced Sweet Potatoes</a> are very similar to this recipe.",
+      "cuisines": [
+        "Indian",
+        "Asian"
+      ],
+      "dishTypes": [
+        "dessert"
+      ],
+      "diets": [
+        "gluten free",
+        "dairy free",
+        "paleolithic",
+        "lacto ovo vegetarian",
+        "primal"
+      ],
+      "occasions": [],
+      "spoonacularScore": 6.907060146331787,
+      "spoonacularSourceUrl": "https://spoonacular.com/indian-sweet-jackfruit-dessert-1095688"
+    }
+  ],
+  "customRecipes": []
+}

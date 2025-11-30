@@ -1,0 +1,5 @@
+- [x] Update tailwind.config.js to add new colors for consistency
+- [x] Update Home.jsx feature cards: remove opacity, apply new styles
+- [x] Update Home.jsx welcome section: remove opacity, apply new styles
+- [x] Update RecipeCard.jsx main card: remove opacity, apply new styles
+- [x] Update RecipeCard.jsx favorite button: remove opacity, apply new styles
